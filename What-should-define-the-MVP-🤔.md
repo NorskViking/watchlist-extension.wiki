@@ -1,4 +1,4 @@
-Many ideas for what this problems this project should solve, comes and goes. Therefore it's important to try to nail down some main functions, that when successfully implemented, we can say we now have an v1.0.0 that we can be happy with.
+Many ideas for what this problems this project should solve or what it should be able to do, comes and goes. Therefore it's important to try to nail down some main functions, that when successfully implemented, we can say we now have an v1.0.0 that we can be happy with.
 
 **What are we trying to create? In "simple" terms:**
 1. An browser-extension, compatible with Firefox and Brave (Chromium-browsers)
